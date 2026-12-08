@@ -19,3 +19,10 @@
 
 ### Table of 2 using for loop
 ### Result: ![screenshot](results/assignment3.png)
+
+
+
+## Assignment 4
+
+### Table of 3 using for loop
+### Result: ![screenshot](results/assignment4.png)
